@@ -214,7 +214,7 @@ public class App {
                 System.out.println("- " + equipement.getNom());
             }
 
-D            Equipement projecteurApresModification = em.find(Equipement.class, projecteurPersiste.getId());
+            Equipement projecteurApresModification = em.find(Equipement.class, projecteurPersiste.getId());
             System.out.println("\nL'équipement existe-t-il encore ? " + (projecteurApresModification != null));
 
         } catch (Exception e) {
